@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Space Grotesk", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+  font-family: var(--font-display);
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-cs {
+  font-family: var(--font-mono);
+}
+
+/* Hide Monaco accessibility help button/widget in CodePad */
+.codesync-codepad .monaco-editor .accessibilityHelpWidget,
+.codesync-codepad .monaco-editor .accessibility-help-widget,
+.codesync-codepad .monaco-editor .accessibility-help {
+  display: none !important;
+}
